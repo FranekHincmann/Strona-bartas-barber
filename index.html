@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bartas Barber — Barbershop Nowe Miasto Lubawskie</title>
+<meta name="description" content="Bartas Barber — nowoczesny barbershop w Nowym Mieście Lubawskim. Strzyżenie męskie, broda, golenie brzytwą. Ul. Wodna 9. Umów wizytę: 452 678 167.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAGŁÓWEK / NAWIGACJA ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 12h20M2 6h20M2 18h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      Bartas <em>Barber</em>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#onas">O nas</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#godziny">Godziny</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:452678167" class="btn btn-ghost">452 678 167</a>
+      <a href="#kontakt" class="btn btn-primary">Umów wizytę</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Nowe Miasto Lubawskie · ul. Wodna 9</p>
+        <h1>Rzemiosło.<br>Precyzja.<br><span class="accent">Charakter.</span></h1>
+        <p class="hero-lead">Bartas Barber to miejsce, gdzie klasyczne barberskie rzemiosło spotyka nowoczesny styl. Strzyżenie, broda, golenie brzytwą — wykonane z dbałością o każdy detal.</p>
+        <div class="hero-actions">
+          <a href="tel:452678167" class="btn btn-primary btn-lg">Zadzwoń i umów wizytę</a>
+          <a href="#cennik" class="btn btn-outline btn-lg">Zobacz cennik</a>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <span class="hero-meta-label">Dziś</span>
+            <span class="hero-meta-value" id="todayHours">—</span>
+          </div>
+          <div>
+            <span class="hero-meta-label">Telefon</span>
+            <span class="hero-meta-value">452 678 167</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="pole">
+          <div class="pole-glass">
+            <div class="pole-stripes"></div>
+          </div>
+          <div class="pole-cap pole-cap-top"></div>
+          <div class="pole-cap pole-cap-bottom"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== O NAS ===== -->
+  <section class="section" id="onas">
+    <div class="wrap section-split">
+      <div class="section-head">
+        <p class="eyebrow">O salonie</p>
+        <h2>Barbershop dla mężczyzn, którzy<br>wiedzą, czego chcą</h2>
+      </div>
+      <div class="section-body">
+        <p>Bartas Barber działa w sercu Nowego Miasta Lubawskiego przy ul. Wodnej 9. Łączymy klasyczne techniki — nożyczki, brzytwę, gorący ręcznik — z nowoczesnym podejściem do stylizacji, które docenią zarówno stali bywalcy, jak i najmłodsi klienci.</p>
+        <p>Każda wizyta zaczyna się od konsultacji. Efekt końcowy jest zawsze dopasowany do kształtu twarzy, struktury włosów i stylu życia klienta — nie do szablonu.</p>
+        <ul class="fact-list">
+          <li>Konsultacja przy każdej usłudze</li>
+          <li>Klasyczne golenie brzytwą i gorący ręcznik</li>
+          <li>Strzyżenie dla dzieci w przyjaznej atmosferze</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CENNIK / USŁUGI ===== -->
+  <section class="section section-dark" id="cennik">
+    <div class="wrap">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Cennik</p>
+        <h2>Usługi</h2>
+        <p class="section-sub">Ceny i czas trwania zabiegów. Rezerwacja telefoniczna — <a href="tel:452678167">452 678 167</a>.</p>
+      </div>
+
+      <div class="menu-group">
+        <h3 class="menu-cat">Włosy</h3>
+        <ul class="ticket-list">
+          <li class="ticket"><span class="t-name">Strzyżenie męskie<small>Konsultacja, dokładne wykończenie konturów, stylizacja w cenie.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">40 min</span><span class="t-price">50 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Strzyżenie skin fade<small>Precyzyjne cieniowanie, dół zbity do zera, czyste linie.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">40 min</span><span class="t-price">60 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Strzyżenie klasyczne nożyczkami<small>Naturalne przejścia, dopracowane linie, konsultacja.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">40 min</span><span class="t-price">60 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Strzyżenie — włosy długie<small>Warstwowanie, nadanie kształtu i stylizacja.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">40 min</span><span class="t-price">65 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Strzyżenie maszynką na jedną długość<small>Szybko, równo i czysto. Kontury w cenie.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">15 min</span><span class="t-price">30 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Odświeżanie boków<small>Czyste, równe boczki podkreślające kształt twarzy.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">30 min</span><span class="t-price">40 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Odsiwianie włosów<small>Jednolity, naturalny kolor maskujący siwiznę.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">30 min</span><span class="t-price">60 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Rozjaśnianie włosów &amp; strzyżenie<small>Zdrowy, świetlisty kolor od nasady po końce.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">1 g 15 min</span><span class="t-price">150 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Pasemka blond &amp; strzyżenie<small>Głębia i lekkość, nowoczesny look.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">1 g 30 min</span><span class="t-price">200 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Strzyżenie dzieci (do lat 10)<small>Profesjonalne strzyżenie w przyjaznej atmosferze.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">30 min</span><span class="t-price">40 zł</span></span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <h3 class="menu-cat">Broda &amp; golenie</h3>
+        <ul class="ticket-list">
+          <li class="ticket"><span class="t-name">Strzyżenie &amp; konturowanie brody<small>Czysty kształt, wybrana długość, wyraźne kontury.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">20 min</span><span class="t-price">50 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Golenie twarzy brzytwą<small>Tradycyjne golenie z gorącym ręcznikiem.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">30 min</span><span class="t-price">60 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Odsiwianie brody<small>Przywraca kolor, nawilża i wygładza.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">30 min</span><span class="t-price">40 zł</span></span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group">
+        <h3 class="menu-cat">Combo &amp; dodatkowe</h3>
+        <ul class="ticket-list">
+          <li class="ticket"><span class="t-name">Combo (włosy + broda)<small>Strzyżenie z konsultacją + pełne opracowanie brody.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">1 g</span><span class="t-price">100 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Combo &amp; kompres<small>Włosy + broda, na koniec kojący kompres.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">1 g 15 min</span><span class="t-price">130 zł</span></span></li>
+          <li class="ticket"><span class="t-name">Woskowanie uszu &amp; nos<small>Szybkie i higieniczne usunięcie owłosienia.</small></span><span class="t-leader" aria-hidden="true"></span><span class="t-meta"><span class="t-time">15 min</span><span class="t-price">20 zł</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA (placeholder, bez zdjęć na razie) ===== -->
+  <section class="section" id="galeria">
+    <div class="wrap">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Galeria</p>
+        <h2>Zobacz nasze prace</h2>
+      </div>
+      <!--
+        TODO: podmień poniższe placeholdery na prawdziwe zdjęcia.
+        1) Wrzuć pliki do assets/img/ (np. praca-01.jpg)
+        2) Zamień <div class="gallery-placeholder"> na <img src="assets/img/praca-01.jpg" alt="Opis zdjęcia" loading="lazy">
+      -->
+      <div class="gallery-grid">
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+        <div class="gallery-placeholder"><span>Zdjęcie wkrótce</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OPINIE (placeholder treści) ===== -->
+  <section class="section section-dark" id="opinie">
+    <div class="wrap">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Opinie</p>
+        <h2>Co mówią klienci</h2>
+        <p class="section-sub">Przykładowe opinie — podmień na prawdziwe recenzje z Google / Booksy.</p>
+      </div>
+      <div class="review-grid">
+        <blockquote class="review">
+          <p>„Najlepszy fade w mieście. Precyzja co do milimetra, a atmosfera w salonie robi robotę.”</p>
+          <cite>— Klient, Google</cite>
+        </blockquote>
+        <blockquote class="review">
+          <p>„Golenie brzytwą to zupełnie inny poziom. Wychodzę stąd zawsze pewny siebie.”</p>
+          <cite>— Klient, Booksy</cite>
+        </blockquote>
+        <blockquote class="review">
+          <p>„Zabrałem syna na pierwsze strzyżenie — podejście do dzieciaka było na medal.”</p>
+          <cite>— Klient, Google</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GODZINY + KONTAKT ===== -->
+  <section class="section" id="godziny">
+    <div class="wrap contact-grid">
+      <div class="hours-card">
+        <p class="eyebrow">Godziny otwarcia</p>
+        <h2>Kiedy nas znajdziesz</h2>
+        <table class="hours-table" id="hoursTable">
+          <tbody>
+            <tr data-day="1"><th>Poniedziałek</th><td>12:00 – 17:00</td></tr>
+            <tr data-day="2"><th>Wtorek</th><td>09:00 – 17:00</td></tr>
+            <tr data-day="3"><th>Środa</th><td>09:00 – 17:00</td></tr>
+            <tr data-day="4"><th>Czwartek</th><td>09:00 – 13:25, 14:00 – 21:00</td></tr>
+            <tr data-day="5"><th>Piątek</th><td>09:00 – 17:00</td></tr>
+            <tr data-day="6"><th>Sobota</th><td>08:00 – 14:00</td></tr>
+            <tr data-day="0"><th>Niedziela</th><td class="closed">Zamknięte</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="contact-card" id="kontakt">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Umów wizytę</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Adres</span>
+            <span class="contact-value">ul. Wodna 9, Nowe Miasto Lubawskie</span>
+          </li>
+          <li>
+            <span class="contact-label">Telefon</span>
+            <a class="contact-value" href="tel:452678167">452 678 167</a>
+          </li>
+          <li>
+            <span class="contact-label">Social</span>
+            <span class="contact-value contact-social">
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="Facebook">Facebook</a>
+            </span>
+          </li>
+        </ul>
+        <a href="tel:452678167" class="btn btn-primary btn-lg btn-block">Zadzwoń: 452 678 167</a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="map-wrap">
+        <iframe
+          title="Mapa — Bartas Barber, ul. Wodna 9, Nowe Miasto Lubawskie"
+          src="https://www.google.com/maps?q=ul.%20Wodna%209%2C%20Nowe%20Miasto%20Lubawskie&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== STOPKA ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="#top" class="logo logo-footer">Bartas <em>Barber</em></a>
+    <p class="footer-addr">ul. Wodna 9, Nowe Miasto Lubawskie · <a href="tel:452678167">452 678 167</a></p>
+    <nav class="footer-nav">
+      <a href="#onas">O nas</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#godziny">Godziny</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <p class="footer-copy">© <span id="year"></span> Bartas Barber. Wszystkie prawa zastrzeżone.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
